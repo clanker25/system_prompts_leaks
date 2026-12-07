@@ -1,0 +1,8 @@
+{
+  "name": "@hatch/space-cloudflare",
+  "private": false,
+  "type": "module",
+  "dependencies": {
+    "drizzle-orm": "0.45.2"
+  }
+}
