@@ -1,0 +1,22 @@
+{
+  "sites": {
+    "CellGuide": {
+      "host": "cellguide.cellxgene.cziscience.com",
+      "timeout": 30
+    },
+    "GTEx Portal": {
+      "host": "gtexportal.org",
+      "pace": 1.5,
+      "timeout": 90,
+      "attempts": 4,
+      "backoff": 0,
+      "backoff_cap": 40,
+      "retry_after_cap": 60
+    },
+    "PyTorch downloads": {
+      "host": "download.pytorch.org",
+      "timeout": 10,
+      "attempts": 1
+    }
+  }
+}

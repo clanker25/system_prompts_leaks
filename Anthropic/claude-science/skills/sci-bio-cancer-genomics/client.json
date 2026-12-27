@@ -1,0 +1,22 @@
+{
+  "sites": {
+    "cBioPortal": {
+      "host": "www.cbioportal.org",
+      "pace": 1.5,
+      "timeout": 10,
+      "attempts": 4,
+      "backoff": 3,
+      "backoff_cap": 8,
+      "retry_after_cap": 5
+    },
+    "CIViC": {
+      "host": "civicdb.org",
+      "pace": 1.5,
+      "timeout": 60,
+      "attempts": 5,
+      "backoff": 1,
+      "backoff_cap": 30,
+      "retry_after_cap": 60
+    }
+  }
+}
